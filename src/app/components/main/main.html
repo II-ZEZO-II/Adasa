@@ -1,0 +1,235 @@
+<div class="mt-25">
+        <div class="header">
+            <div class="container mx-auto max-w-7xl gap-2 px-2 py-15 flex flex-col justify-center items-center text-center">
+                <div class="tag w-fit">
+                <div class="flex flex-row items-center rounded-full border border-orange-400 bg-orange-500/20 text-neutral-400 px-4 py-1.5"> <p class="me-2">مرحبا بك في عدسة</p> <i class="fa-solid fa-circle animate-pulse text-[9px] text-orange-500 me-1 mt-1"></i><i class="fa-solid fa-circle text-[6px] text-orange-500/30 mt-1.5"></i></div>
+                </div>
+                <div class="title flex flex-col gap-10">
+                <p class="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight tracking-tight">اكتشف <span class="bg-linear-to-r from-orange-700 to-orange-400 bg-clip-text text-transparent">فن</span> <br> التصوير الفوتوغرافي</p>
+                <p class="text-xl md:text-2xl text-neutral-400 max-w-2xl mx-auto leading-relaxed">انغمس في أسرار المحترفين ونصائح عملية لتطوير مهاراتك في التصوير.</p>
+                </div>
+                <div class="buttons flex flex-row gap-4 items-center ">
+                <a routerLink="/aboutus" class="border border-neutral-500/45 cursor-pointer rounded-full text-lg px-10 py-4 hover:border-orange-600 hover:text-orange-600 hover:bg-orange-200/25 transition-all duration-300">اعرف المزيد <i class="fa-solid fa-circle-info"></i></a>
+                <a routerLink="/blog" class="bg-linear-to-l from-orange-600 to-orange-400 cursor-pointer rounded-full text-lg px-10 py-4 hover:-translate-y-2 transition-all duration-300"><i class="fa-solid fa-arrow-left me-2 text-sm"></i>استكشف المقالات</a>
+                </div>
+                <div class="tags flex flex-row mt-5  gap-7">
+                <div class="tag flex flex-col items-center gap-2 rounded-2xl px-15 py-2 border border-neutral-500/25 bg-[#161514]/90 hover:scale-110 duration-300">
+                    <i class="fa-solid fa-pen-nib text-orange-600 text-2xl"></i>
+                    <p class="text-orange-400 text-2xl font-bold">6</p>
+                    <p class="text-neutral-500">كاتب</p>
+                </div>
+                <div class="tag flex flex-col items-center gap-2 rounded-2xl px-15 py-2 border border-neutral-500/25 bg-[#161514]/90 hover:scale-110 duration-300">
+                    <i class="fa-solid fa-folder-open text-orange-600 text-2xl"></i>
+                    <p class="text-orange-400 text-2xl font-bold">4</p>
+                    <p class="text-neutral-500">تصنيفات</p>
+                </div>
+                <div class="tag flex flex-col items-center gap-2 rounded-2xl px-15 py-2 border border-neutral-500/25 bg-[#161514]/90 hover:scale-110 duration-300">
+                    <i class="fa-solid fa-users text-orange-600 text-2xl"></i>
+                    <p dir="rtl" class="text-orange-400 text-2xl font-bold">+10الف</p>
+                    <p class="text-neutral-500">قارئ</p>
+                </div>
+                <div class="tag flex flex-col items-center gap-2 rounded-2xl px-15 py-2 border border-neutral-500/25 bg-[#161514]/90 hover:scale-110 duration-300">
+                    <i class="fa-solid fa-newspaper text-orange-600 text-2xl"></i>
+                    <p class="text-orange-400 text-2xl font-bold">50+</p>
+                    <p class="text-neutral-500">مقالة</p>
+                </div>
+                </div>
+            </div>
+        </div>
+
+        <div dir="rtl" class="firstSection bg-black w-full flex flex-col gap-4 mt-10">
+            <div class="container mx-auto max-w-7xl gap-2 px-2 flex flex-col items-end py-30">
+                <div class="sectionTitle flex flex-col w-full">
+                    <div class="tag w-fit mb-2">
+                    <div class="flex flex-row-reverse items-center rounded-full border border-orange-400 bg-orange-500/20 text-orange-400 px-4 py-1.5"> <p class="me-2"> مميز </p> <i class="fa-solid fa-circle animate-pulse text-[9px] text-orange-500 me-1 mt-1"></i><i class="fa-solid fa-circle text-[6px] text-orange-500/30 mt-1.5"></i></div>
+                    </div>
+                    <div class="name flex flex-col gap-4 mb-10">
+                        <p class="text-5xl font-bold text-white">مقالات مختارة</p>
+                        <div class="flex flex-row justify-between">
+                            <p class="text-neutral-400">محتوى منتقى لبدء رحلة تعلمك</p>
+                            <a routerLink="/blog" class="rounded-lg px-5 py-3 bg-linear-to-l from-orange-700 to-orange-500 cursor-pointer hover:-translate-y-2 duration-300">عرض الكل <i class="fa-solid fa-arrow-left"></i></a>
+                        </div>
+                    </div>
+                    <div class="content flex flex-col gap-5">
+                        @for(post of posts.slice(0,3); track post){
+                        <div class="box rounded-2xl overflow-hidden border border-neutral-500/40 flex sm:flex-col lg:flex-row hover:border-orange-700 duration-300 group">
+                            <div class="imgSec relative sm:w-full lg:w-1/2 overflow-hidden h-96">
+                                <img src="{{post.image}}" alt="" class="w-full h-full object-cover group-hover:scale-115 duration-300">
+                                <div class="tag absolute top-4 inset-s-4 items-center gap-1.5 px-3 py-1.5 bg-linear-to-r from-orange-500 to-yellow-500 text-white text-xs font-semibold rounded-full">
+                                    <i class="fa-solid fa-star text-2xs"></i>
+                                    مميز
+                                </div>
+                            </div>
+                            <div class="detailsSec sm:w-full lg:w-1/2 p-8 md:p-10 flex flex-col  bg-[#161616]">
+                                <div class="title flex flex-col">
+                                    <div class="tag flex flex-row gap-3 items-center">
+                                        <div class="text-orange-500 border border-orange-700/35 bg-orange-500/25 rounded-full px-3 py-1 text-sm font-bold">{{post.category}}</div>
+                                        <div class="text-neutral-500 text-sm"><i class="fa-regular fa-clock"></i> {{post.readTime}}</div>
+                                    </div>
+                                    <div class="desc">
+                                        <p class="text-3xl font-bold mb-4 group-hover:text-orange-700 leading-tight">{{post.title}}</p>
+                                        <p class="leading-relaxed text-neutral-400">{{post.excerpt}}</p>
+                                    </div>
+                                </div>
+                                <div class="user flex flex-row justify-between sm:mt-20 lg:mt-auto">
+                                    <div class="avatar flex flex-row gap-3">
+                                        <div class="user relative">
+                                            <img src="{{post.author.avatar}}" alt="" class="size-12 rounded-full object-cover border border-neutral-500">
+                                            <div class="absolute -bottom-1 -left-1 w-4 h-4 bg-orange-500 rounded-full border-2 border-[#161616]"><i class="fa-solid fa-cicle"></i></div>
+                                        </div>
+                                        <div class="userDetails flex flex-col gap-1">
+                                            <p class="text-white text-sm font-bold">{{post.author.name}}</p>
+                                            <p class="text-neutral-500 text-xs">{{post.date}}</p>
+                                        </div>
+                                    </div>
+                                    <a routerLink="" class="text-orange-700">اقرأ المقال <i class="fa-solid fa-arrow-left group-hover:ms-2 duration-300"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="secondSection bg-[#111111] w-full flex flex-col gap-4 border-t border-neutral-500/30">
+            <div class="container mx-auto max-w-7xl gap-2 px-2 flex flex-col justify-center py-30">
+                <div class="sectionTitle flex flex-col items-center justify-center text-center">
+                    <div class="tag w-fit">
+                    <div class="flex flex-row items-center rounded-full border border-orange-400 bg-orange-500/20 text-orange-500 px-4 py-1.5"> <p class="me-2"> التصنيفات </p> <i class="fa-solid fa-circle animate-pulse text-[9px] text-orange-500 me-1 mt-1"></i><i class="fa-solid fa-circle text-[6px] text-orange-500/30 mt-1.5"></i></div>
+                    </div>
+                    <div class="title flex flex-col gap-5">
+                        <p class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight tracking-tight">استكشف حسب الموضوع</p>
+                        <p class="text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto leading-relaxed">اعثر علي محتوي مصمم حسب اهتماماتك</p>
+                    </div>
+                </div>
+                <div dir="rtl" class="sectionContent mt-5">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                        <div routerLink="" class="box p-6 flex flex-row justify-between items-center border border-neutral-500/30 rounded-xl bg-[#161616] hover:bg-linear-to-br from-orange-600 to-orange-400 hover:-translate-y-2 cursor-pointer group duration-300">
+                            <div class="Desc flex flex-col gap-3">
+                                <div class="icon size-12 flex justify-center items-center rounded-lg border border-orange-500 bg-orange-500/30 group-hover:border-transparent group-hover:bg-white/20 duration-300">
+                                    <i class="fa-solid fa-sun text-orange-500 text-xl group-hover:text-white duration-300"></i>
+                                </div>
+                                <p class="font-bold">اضاءة</p>
+                                <p class="text-neutral-500">3مقال</p>
+                            </div>
+                            <div class="toggle rounded-full size-8 flex items-center justify-center bg-white/20 opacity-0 group-hover:opacity-100 duration-300">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </div>
+                        </div>
+                        <div routerLink="" class="box p-6 flex flex-row justify-between items-center border border-neutral-500/30 rounded-xl bg-[#161616] hover:bg-linear-to-br from-orange-600 to-orange-400 hover:-translate-y-2 cursor-pointer group duration-300">
+                            <div class="Desc flex flex-col gap-3">
+                                <div class="icon size-12 flex justify-center items-center rounded-lg border border-orange-500 bg-orange-500/30 group-hover:border-transparent group-hover:bg-white/20 duration-300">
+                                    <i class="fa-solid fa-user text-orange-500 text-xl group-hover:text-white duration-300"></i>
+                                </div>
+                                <p class="font-bold">بورتريه</p>
+                                <p class="text-neutral-500">3مقال</p>
+                            </div>
+                            <div class="toggle rounded-full size-8 flex items-center justify-center bg-white/20 opacity-0 group-hover:opacity-100 duration-300">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </div>
+                        </div>
+                        <div routerLink="" class="box p-6 flex flex-row justify-between items-center border border-neutral-500/30 rounded-xl bg-[#161616] hover:bg-linear-to-br from-orange-600 to-orange-400 hover:-translate-y-2 cursor-pointer group duration-300">
+                            <div class="Desc flex flex-col gap-3">
+                                <div class="icon size-12 flex justify-center items-center rounded-lg border border-orange-500 bg-orange-500/30 group-hover:border-transparent group-hover:bg-white/20 duration-300">
+                                    <i class="fa-solid fa-mountain text-orange-500 text-xl group-hover:text-white duration-300"></i>
+                                </div>
+                                <p class="font-bold">مناظر طبيعية</p>
+                                <p class="text-neutral-500">2مقال</p>
+                            </div>
+                            <div class="toggle rounded-full size-8 flex items-center justify-center bg-white/20 opacity-0 group-hover:opacity-100 duration-300">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </div>
+                        </div>
+                        <div routerLink="" class="box p-6 flex flex-row justify-between items-center border border-neutral-500/30 rounded-xl bg-[#161616] hover:bg-linear-to-br from-orange-600 to-orange-400 hover:-translate-y-2 cursor-pointer group duration-300">
+                            <div class="Desc flex flex-col gap-3">
+                                <div class="icon size-12 flex justify-center items-center rounded-lg border border-orange-500 bg-orange-500/30 group-hover:border-transparent group-hover:bg-white/20 duration-300">
+                                    <i class="fa-solid fa-sliders text-orange-500 text-xl group-hover:text-white duration-300"></i>
+                                </div>
+                                <p class="font-bold">تقنيات</p>
+                                <p class="text-neutral-500">5مقال</p>
+                            </div>
+                            <div class="toggle rounded-full size-8 flex items-center justify-center bg-white/20 opacity-0 group-hover:opacity-100 duration-300">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </div>
+                        </div>
+                        <div routerLink="" class="box p-6 flex flex-row justify-between items-center border border-neutral-500/30 rounded-xl bg-[#161616] hover:bg-linear-to-br from-orange-600 to-orange-400 hover:-translate-y-2 cursor-pointer group duration-300">
+                            <div class="Desc flex flex-col gap-3">
+                                <div class="icon size-12 flex justify-center items-center rounded-lg border border-orange-500 bg-orange-500/30 group-hover:border-transparent group-hover:bg-white/20 duration-300">
+                                    <i class="fa-solid fa-helmet-safety text-orange-500 text-xl group-hover:text-white duration-300"></i>
+                                </div>
+                                <p class="font-bold">معدات</p>
+                                <p class="text-neutral-500">3مقال</p>
+                            </div>
+                            <div class="toggle rounded-full size-8 flex items-center justify-center bg-white/20 opacity-0 group-hover:opacity-100 duration-300">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="thirdSection bg-black w-full border-t border-neutral-500/30">
+            <div dir="rtl" class="container mx-auto max-w-7xl flex flex-col justify-start py-25 px-2">
+                <div class="sectionTitle flex flex-col">
+                    <div class="tag w-fit">
+                        <div class="flex flex-row-reverse items-center rounded-full border border-orange-400 bg-orange-500/20 text-orange-500 px-4 py-1.5"> <p class="me-2"> الاحدث </p> <i class="fa-solid fa-circle animate-pulse text-[9px] text-orange-500 me-1 mt-1"></i><i class="fa-solid fa-circle text-[6px] text-orange-500/30 mt-1.5"></i></div>
+                    </div>
+                    <div class="titleDesc mt-5">
+                    <div class="name flex flex-col gap-4 mb-10">
+                        <p class="text-5xl font-bold text-white">أحدث المقالات</p>
+                        <div class="flex flex-row justify-between">
+                            <p class="text-neutral-400">محتوى جديد طازج من المطبعة</p>
+                            <a routerLink="/blog" class="rounded-lg px-5 py-3 bg-linear-to-l from-orange-700 to-orange-500 cursor-pointer hover:-translate-y-2 duration-300">عرض جميع المقالات <i class="fa-solid fa-arrow-left"></i></a>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <div class="sectionContent grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-10">
+                    @for (post of posts.slice(3,6); track post) {
+                    <div class="box rounded-xl overflow-hidden flex flex-col hover:-translate-y-1 duration-300 cursor-pointer group">
+                        <div class="imgSection relative h-70 overflow-hidden">
+                            <img src="{{post.image}}" alt="" class="object-cover w-full h-full group-hover:scale-110 duration-300">
+                            <div class="tag absolute top-5 right-5 text-sm px-3 py-1 text-white bg-black/30 rounded-full">{{post.category}}</div>
+                            <div class="layer absolute bottom-0 left-0 right-0 top-0 bg-linear-to-t from-black/60 to-black/10 opacity-0 group-hover:opacity-100 duration-300"></div>
+                        </div>
+                        <div class="descSection bg-[#161616] p-5 flex flex-col">
+                            <div class="flex flex-row items-center text-neutral-500 text-sm"><i class="fa-regular fa-clock me-1 text-[13px]"></i>{{post.readTime}}<i class="fa-solid fa-circle text-[5px] mx-3"></i>{{post.date}}</div>
+                            <p class="mt-5 font-bold text-xl leading-tight text-white group-hover:text-orange-500 duration-300">{{post.title}}</p>
+                            <p class="mt-5 text-neutral-500 text-sm">{{post.excerpt}}</p>
+                            <hr class="text-neutral-500 my-7">
+                            <div class="user flex flex-row justify-between items-center">
+                                <div class="details flex flex-row items-center gap-3">
+                                    <div class="userImg size-9 border border-neutral-400/40 rounded-full overflow-hidden">
+                                        <img src="{{post.author.avatar}}" class="w-full f-full object-cover" alt="">
+                                    </div>
+                                    <div class="userName flex flex-col">
+                                        <p class="text-sm">{{post.author.name}}</p>
+                                        <p class="text-xs text-neutral-500">{{post.author.role}}</p>
+                                    </div>
+                                </div>
+                                <div class="bg-orange-500/20 text-orange-500 border border-orange-500/20 rounded-full size-8 flex items-center justify-center group-hover:text-white group-hover:bg-orange-500 group-hover:border-transparent duration-300"><i class="fa-solid fa-arrow-left"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="fourthSection bg-black w-full relative">
+            <div class="absolute size-50 bg-orange-500/40 blur-3xl top-0 left-1/2 -translate-x-1/2 rounded-full"></div>
+            <div class="container mx-auto max-w-7xl flex justify-center items-center py-25 px-2">
+                <div class="box w-2/3 z-1 bg-[#161616] border border-neutral-500/40 rounded-xl p-7 flex flex-col items-center justify-center text-center gap-5">
+                    <div class="bg-orange-500 rounded-xl size-15 flex items-center justify-center"><i class="fa-regular fa-envelope text-2xl"></i></div>
+                    <p class="text-4xl font-bold ">اشترك في <span class="bg-linear-to-r from-orange-600 to-orange-400 bg-clip-text text-transparent">نشرتنا  الاخبارية</span></p>
+                    <p class="text-neutral-500">احصل على نصائح التصوير الحصرية ودروس جديدة مباشرة في بريدك الإلكتروني</p>
+                    <div class="input flex flex-col sm:flex-row gap-3 max-w-lg w-full mb-6">
+                        <button class="cursor-pointer px-8 py-4 bg-linear-to-r from-orange-500 to-orange-600 text-white font-semibold rounded-xl hover:from-orange-600 hover:to-orange-700 transition-all duration-300">اشترك الان</button>
+                        <input dir="rtl" type="email" placeholder="أدخل بريدك الإلكتروني" class="flex-1 px-5 py-4 rounded-xl bg-[#0a0a0a] border border-[#262626] focus:outline-none focus:border-orange-500/50 text-white placeholder-neutral-500 transition-colors">
+                    </div>
+                </div>
+            </div>
+        </div>
+</div>

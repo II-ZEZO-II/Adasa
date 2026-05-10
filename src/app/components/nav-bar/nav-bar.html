@@ -1,0 +1,20 @@
+<nav class="fixed top-0 inset-x-0 py-2 z-40 bg-[#0a0a0a]/95 backdrop-blur-xl">
+  <div class="container mx-auto max-w-7xl gap-2 px-2 py-1.5 flex items-center justify-between">
+    <div class="flex flex-row items-center justify-center gap-4 text-white">
+        <button routerLink="/blog" class="cursor-pointer bg-orange-500 px-8 py-3 rounded-full hover:-translate-y-1.5 transition-all duration-300">ابدأ القراءة</button>
+        <i class="fa-solid fa-magnifying-glass text-neutral-500 hover:text-orange-500 text-xl cursor-pointer duration-300"></i>
+    </div>
+    <div class="flex flex-row gap-5 border border-slate-200/15 px-5 py-1 rounded-xl">  <!--bg-gray-100/50-->
+      <a class="cursor-pointer px-3 py-2 rounded-full text-neutral-500 hover:text-white transition-all duration-300" routerLinkActive="text-white bg-linear-to-l from-orange-600 to-orange-400" routerLink="/aboutus">من نحن</a>
+      <a class="cursor-pointer px-3 py-2 rounded-full text-neutral-500 hover:text-white transition-all duration-300" routerLinkActive="text-white bg-linear-to-l from-orange-600 to-orange-400" routerLink="/blog">المدونة</a>
+      <a class="cursor-pointer px-3 py-2 rounded-full text-neutral-500 hover:text-white transition-all duration-300" routerLinkActive="text-white bg-linear-to-l from-orange-600 to-orange-400" routerLink="/home">الرئيسية</a>
+    </div>
+    <div routerLink="/home" class="cursor-pointer flex flex-row items-center justify-center gap-2">
+        <div class="title flex flex-col gap-1 items-end justify-center">
+            <p class="text-white text-2xl">عدسة</p>
+            <p class="text-orange-300 text-xs">عالم التصوير الفوتوجرافي</p>
+        </div>
+        <img src="images/logo.png" alt="" class="size-12">
+    </div>
+  </div>
+</nav>
